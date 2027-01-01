@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create Account | NutriFit</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/auth.css">
+
+</head>
+
+<body>
+
+<main class="auth-container">
+
+    <!-- LEFT SECTION -->
+
+    <section class="auth-visual">
+
+        <a href="index.html" class="logo">
+            <span class="logo-icon">N</span>
+            Nutri<span>Fit</span>
+        </a>
+
+        <div class="visual-content">
+
+            <span class="eyebrow">START YOUR JOURNEY</span>
+
+            <h1>
+                Your health.<br>
+                <span>Your choices.</span>
+            </h1>
+
+            <p>
+                Build healthier eating habits with personalized
+                vegetarian ingredient guidance designed around
+                your nutritional needs.
+            </p>
+
+            <div class="visual-food">
+                <span>🍎</span>
+                <span>🥑</span>
+                <span>🥗</span>
+                <span>🥦</span>
+                
+            </div>
+
+            <div class="visual-note">
+                ✦ A healthier lifestyle starts here.
+            </div>
+
+        </div>
+
+        <p class="visual-footer">
+            © 2026 NutriFit. All rights reserved.
+        </p>
+
+    </section>
+
+
+    <!-- RIGHT SECTION -->
+
+    <section class="auth-form-section">
+
+        <div class="form-wrapper">
+
+            <div class="mobile-logo">
+
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">N</span>
+                    Nutri<span>Fit</span>
+                </a>
+
+            </div>
+
+
+            <div class="form-heading">
+
+                <span class="section-tag">GET STARTED</span>
+
+                <h2>Create your account</h2>
+
+                <p>
+                    Join NutriFit and make more informed food choices.
+                </p>
+
+            </div>
+
+
+            <!-- REGISTRATION FORM -->
+
+            <form id="register-form">
+
+                <!-- FULL NAME -->
+
+                <div class="form-group">
+
+                    <label for="fullname">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="fullname"
+                        placeholder="Enter your full name"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- EMAIL -->
+
+                <div class="form-group">
+
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email address"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- PASSWORD -->
+
+                <div class="form-group">
+
+                    <label for="password">Password</label>
+
+                    <div class="password-wrapper">
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Create a password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            class="toggle-password"
+                            data-target="password"
+                        >
+                            Show
+                        </button>
+
+                    </div>
+
+                    <div class="password-strength">
+
+                        <div class="strength-track">
+                            <div id="strength-bar"></div>
+                        </div>
+
+                        <small id="strength-text">
+                            Use at least 8 characters.
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CONFIRM PASSWORD -->
+
+                <div class="form-group">
+
+                    <label for="confirm-password">
+                        Confirm Password
+                    </label>
+
+                    <div class="password-wrapper">
+
+                        <input
+                            type="password"
+                            id="confirm-password"
+                            placeholder="Re-enter your password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            class="toggle-password"
+                            data-target="confirm-password"
+                        >
+                            Show
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TERMS -->
+
+                <div class="form-options">
+
+                    <label class="remember-label">
+
+                        <input
+                            type="checkbox"
+                            id="terms"
+                            required
+                        >
+
+                        <span>
+                            I agree to the Terms and Conditions.
+                        </span>
+
+                    </label>
+
+                </div>
+
+
+                <!-- BUTTON -->
+
+                <button type="submit" class="login-button">
+
+                    Create Account
+
+                    <span>→</span>
+
+                </button>
+
+
+                <p
+                    id="register-message"
+                    class="form-message"
+                    aria-live="polite"
+                ></p>
+
+
+            </form>
+
+
+            <div class="form-divider">
+                <span>OR</span>
+            </div>
+
+
+            <p class="signup-text">
+
+                Already have an account?
+
+                <a href="login.html">Login</a>
+
+            </p>
+
+
+            <p class="form-disclaimer">
+
+                Your nutritional journey starts with
+                informed choices.
+
+            </p>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<script src="js/register.js"></script>
+
+</body>
+</html>
